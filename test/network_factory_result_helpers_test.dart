@@ -121,23 +121,25 @@ void main() {
     );
   });
 
-  test('maps timeout DioException to TimeoutError', () async {
-    await _registerDefaultFactory();
-    final dio = await NetworkKitFactory.dio();
-    dio.httpClientAdapter = _MockAdapter.error(
-      (options) => DioException.connectionTimeout(
-        timeout: const Duration(seconds: 1),
-        requestOptions: options,
-      ),
-    );
+  for (final type in DioExceptionType.values.where(
+    (type) => type.name.endsWith('Timeout'),
+  )) {
+    test('maps ${type.name} DioException to TimeoutError', () async {
+      await _registerDefaultFactory();
+      final dio = await NetworkKitFactory.dio();
+      dio.httpClientAdapter = _MockAdapter.error(
+        (options) => DioException(requestOptions: options, type: type),
+      );
 
-    final res = await NetworkKitFactory.instance.get('/timeout');
+      final res = await NetworkKitFactory.instance.get('/timeout');
 
-    expect(res, isA<result.Error<Response<dynamic>, NetworkError>>());
-    if (res case result.Error(error: final error)) {
-      expect(error, isA<TimeoutError>());
-    }
-  });
+      if (res case result.Error(error: final error)) {
+        expect(error, isA<TimeoutError>());
+      } else {
+        fail('Expected Error result');
+      }
+    });
+  }
 
   test('maps cancel DioException to CancelledError', () async {
     await _registerDefaultFactory();

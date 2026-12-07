@@ -546,6 +546,8 @@ class NetworkKitFactory {
       case DioExceptionType.connectionTimeout:
       case DioExceptionType.sendTimeout:
       case DioExceptionType.receiveTimeout:
+      // Dio 5.10 added this enum value. Use its name to support older versions.
+      case _ when e.type.name == 'transformTimeout':
         return build(
           TimeoutError(
             message: message,
@@ -575,9 +577,7 @@ class NetworkKitFactory {
             dioException: e,
           ),
         );
-      case DioExceptionType.badResponse:
-      case DioExceptionType.unknown:
-      case DioExceptionType.badCertificate:
+      default:
         break;
     }
 
