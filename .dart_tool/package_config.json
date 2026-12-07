@@ -27,7 +27,7 @@
     },
     {
       "name": "clock",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/clock-1.1.2",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/clock-1.1.3",
       "packageUri": "lib/",
       "languageVersion": "3.4"
     },
@@ -39,7 +39,7 @@
     },
     {
       "name": "connectivity_plus",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/connectivity_plus-7.1.1",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/connectivity_plus-7.3.2",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     },
@@ -51,19 +51,19 @@
     },
     {
       "name": "dbus",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/dbus-0.7.13",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/dbus-0.8.1",
       "packageUri": "lib/",
-      "languageVersion": "2.17"
+      "languageVersion": "3.0"
     },
     {
       "name": "dio",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/dio-5.9.2",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/dio-5.11.1",
       "packageUri": "lib/",
       "languageVersion": "2.18"
     },
     {
       "name": "dio_web_adapter",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/dio_web_adapter-2.1.2",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/dio_web_adapter-2.2.2",
       "packageUri": "lib/",
       "languageVersion": "3.3"
     },
@@ -89,25 +89,25 @@
       "name": "flutter",
       "rootUri": "file:///Users/mohammad/Documents/develop/flutter/packages/flutter",
       "packageUri": "lib/",
-      "languageVersion": "3.9"
+      "languageVersion": "3.11"
     },
     {
       "name": "flutter_lints",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/flutter_lints-5.0.0",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/flutter_lints-6.0.0",
       "packageUri": "lib/",
-      "languageVersion": "3.5"
+      "languageVersion": "3.8"
     },
     {
       "name": "flutter_test",
       "rootUri": "file:///Users/mohammad/Documents/develop/flutter/packages/flutter_test",
       "packageUri": "lib/",
-      "languageVersion": "3.9"
+      "languageVersion": "3.11"
     },
     {
       "name": "flutter_web_plugins",
       "rootUri": "file:///Users/mohammad/Documents/develop/flutter/packages/flutter_web_plugins",
       "packageUri": "lib/",
-      "languageVersion": "3.9"
+      "languageVersion": "3.11"
     },
     {
       "name": "http",
@@ -141,15 +141,15 @@
     },
     {
       "name": "lints",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/lints-5.1.1",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/lints-6.1.0",
       "packageUri": "lib/",
-      "languageVersion": "3.6"
+      "languageVersion": "3.8"
     },
     {
       "name": "matcher",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/matcher-0.12.19",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/matcher-0.12.20",
       "packageUri": "lib/",
-      "languageVersion": "3.7"
+      "languageVersion": "3.10"
     },
     {
       "name": "material_color_utilities",
@@ -159,13 +159,13 @@
     },
     {
       "name": "meta",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/meta-1.17.0",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/meta-1.19.0",
       "packageUri": "lib/",
       "languageVersion": "3.5"
     },
     {
       "name": "mime",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/mime-2.0.0",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/mime-2.1.0",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     },
@@ -177,13 +177,13 @@
     },
     {
       "name": "nm",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/nm-0.5.0",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/nm-0.6.0",
       "packageUri": "lib/",
-      "languageVersion": "2.12"
+      "languageVersion": "3.0"
     },
     {
       "name": "package_info_plus",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/package_info_plus-10.1.0",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/package_info_plus-10.2.2",
       "packageUri": "lib/",
       "languageVersion": "3.10"
     },
@@ -201,9 +201,9 @@
     },
     {
       "name": "petitparser",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/petitparser-7.0.2",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/petitparser-7.1.0",
       "packageUri": "lib/",
-      "languageVersion": "3.8"
+      "languageVersion": "3.13"
     },
     {
       "name": "plugin_platform_interface",
@@ -221,7 +221,7 @@
       "name": "sky_engine",
       "rootUri": "file:///Users/mohammad/Documents/develop/flutter/bin/cache/pkg/sky_engine",
       "packageUri": "lib/",
-      "languageVersion": "3.9"
+      "languageVersion": "3.11"
     },
     {
       "name": "source_span",
@@ -231,7 +231,7 @@
     },
     {
       "name": "stack_trace",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/stack_trace-1.12.1",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/stack_trace-1.12.2",
       "packageUri": "lib/",
       "languageVersion": "3.4"
     },
@@ -255,9 +255,9 @@
     },
     {
       "name": "test_api",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/test_api-0.7.10",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/test_api-0.7.12",
       "packageUri": "lib/",
-      "languageVersion": "3.7"
+      "languageVersion": "3.10"
     },
     {
       "name": "typed_data",
@@ -267,33 +267,33 @@
     },
     {
       "name": "vector_math",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/vector_math-2.2.0",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/vector_math-2.4.4",
       "packageUri": "lib/",
-      "languageVersion": "3.1"
+      "languageVersion": "3.10"
     },
     {
       "name": "vm_service",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/vm_service-15.2.0",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/vm_service-15.4.0",
       "packageUri": "lib/",
       "languageVersion": "3.5"
     },
     {
       "name": "web",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/web-1.1.1",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/web-1.1.2",
       "packageUri": "lib/",
-      "languageVersion": "3.4"
+      "languageVersion": "3.13"
     },
     {
       "name": "win32",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/win32-6.3.0",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/win32-6.4.0",
       "packageUri": "lib/",
       "languageVersion": "3.10"
     },
     {
       "name": "xml",
-      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/xml-7.0.1",
+      "rootUri": "file:///Users/mohammad/.pub-cache/hosted/pub.dev/xml-7.1.0",
       "packageUri": "lib/",
-      "languageVersion": "3.11"
+      "languageVersion": "3.13"
     },
     {
       "name": "network_kit",
@@ -303,8 +303,8 @@
     }
   ],
   "generator": "pub",
-  "generatorVersion": "3.11.1",
+  "generatorVersion": "3.13.5",
   "flutterRoot": "file:///Users/mohammad/Documents/develop/flutter",
-  "flutterVersion": "3.41.4",
+  "flutterVersion": "3.47.6",
   "pubCache": "file:///Users/mohammad/.pub-cache"
 }
